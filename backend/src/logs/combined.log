@@ -1,0 +1,68 @@
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T14:42:53.487Z"}
+{"level":"info","message":"Server running on port ${PORT}","timestamp":"2026-02-01T14:42:53.496Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T14:43:21.692Z"}
+{"level":"info","message":"Server running on port ${PORT}","timestamp":"2026-02-01T14:43:21.697Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:18:58.751Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-02-01T15:18:58.774Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:19:43.180Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:19:43.190Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:23:52.326Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:23:52.354Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:36:27.138Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:36:27.147Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:38:15.664Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:38:15.673Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:38:38.142Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:38:38.151Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:38:50.926Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:38:50.937Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:39:06.514Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:39:06.521Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:39:09.542Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:39:09.549Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:39:50.833Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:39:50.849Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:41:35.606Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:41:35.616Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:41:53.997Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:41:54.005Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:43:44.442Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:43:44.449Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:47:06.434Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:47:06.441Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:48:12.540Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:48:12.547Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:51:01.878Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:51:01.888Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:51:09.867Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:51:09.874Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:52:22.438Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:52:22.445Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:52:33.262Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:52:33.269Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:52:51.396Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:52:51.407Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:53:11.577Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:53:11.593Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:57:03.978Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:57:03.986Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:57:15.429Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:57:15.435Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T15:57:34.192Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T15:57:34.207Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T16:02:02.932Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T16:02:02.942Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T16:03:06.341Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T16:03:06.360Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T16:03:12.795Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T16:03:12.805Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T16:06:57.253Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T16:06:57.266Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T16:07:01.331Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T16:07:01.339Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T16:09:56.740Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T16:09:56.769Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T16:12:37.438Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T16:12:37.446Z"}
+{"level":"info","message":"Mongodb connected","timestamp":"2026-02-01T19:12:55.245Z"}
+{"level":"info","message":"Server running on port 8080","timestamp":"2026-02-01T19:12:55.262Z"}
