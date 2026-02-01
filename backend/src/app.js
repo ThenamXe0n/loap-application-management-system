@@ -6,7 +6,8 @@ import morgan from "morgan";
 import rateLimit from "express-rate-limit";
 import logger from "./utils/logger.js";
 import cookieParser from "cookie-parser";
-import authRoutes from "./routes/auth.routes.js";
+import ApiEndPointRouter from "./routes/endpoints.routes.js"
+
 
 const app = express();
 
@@ -34,7 +35,8 @@ app.use((err, req, res, next) => {
   });
 });
 
-app.use("/api/auth", authRoutes);
+
+app.use("/api",ApiEndPointRouter)
 
 app.get("/health", (req, res) => {
   res.json({ status: "OK", uptime: process.uptime() });
